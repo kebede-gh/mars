@@ -1,0 +1,46 @@
+{
+  "files": {
+    "analytical_degradation.jsonl.gz": {
+      "cases": 100,
+      "sha256": "194826c7df68f08a84aee3b55c350438d4d5d4242587c0c65086eb34ccb87c44",
+      "splits": {
+        "test": 100
+      }
+    },
+    "analytical_primary.jsonl.gz": {
+      "cases": 300,
+      "sha256": "e5851a9a2c79ccf77ef23394a788ab8cf7d3358bc4b16640f16fd0a3ffe70941",
+      "splits": {
+        "dev": 100,
+        "test": 150,
+        "validation": 50
+      }
+    },
+    "composition_degradation.jsonl.gz": {
+      "cases": 60,
+      "sha256": "857d174c9029800ca512af0378ec14829e9539e08a8939476270770e570b61bf",
+      "splits": {
+        "dev": 27,
+        "test": 25,
+        "validation": 8
+      }
+    },
+    "composition_primary.jsonl.gz": {
+      "cases": 180,
+      "sha256": "188baa6363e7e300be4ac82d92a7c53115e2a092760140c563671e6b7f008965",
+      "splits": {
+        "dev": 60,
+        "test": 90,
+        "validation": 30
+      }
+    }
+  },
+  "frozen_source_sha256": {
+    "storage/benchmark/gold/gold_cases.jsonl": "8fe7cdf25a9b700683306787d6c8df16457212f97cca450e33f2e83afc8d25c8",
+    "storage/benchmark/robustness/coordinator_only/cases.jsonl": "310a0cd86febb59ef6847f136f3f77391bc946305d3af240a02cd8c07c026bec",
+    "storage/semantic_composition/benchmark/gold/gold_cases.jsonl": "ad3ab15e5296871c4a578b0a38d1ef74984db7f44f824d0696d8fc53827cd87a",
+    "storage/semantic_composition/benchmark/robustness/cases.jsonl": "89ed589cfaf7798ee7535cbefe52c03252462a4ca853c92ea27c0f2753aeebfe",
+    "storage/semantic_composition/benchmark/robustness/coordinator_only/gold.jsonl": "a6b8bd9fc3aa760a4bb8e9f19d236b1adcec6e4ab110e54b197df8b1a754ac01"
+  },
+  "schema": "mars-public-replay-v1"
+}

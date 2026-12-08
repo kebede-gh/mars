@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mars"
+version = "0.1.0"
+description = "Evidence-governed deterministic multi-agent analytical services"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10,<3.11"
+dependencies = ["pydantic==2.13.4", "python-dotenv==1.2.2", "pandas==2.3.3", "numpy==2.2.6", "pyarrow==24.0.0", "matplotlib==3.10.9", "fastapi==0.140.13", "uvicorn==0.51.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1", "httpx==0.28.1"]
+
+[project.urls]
+Repository = "https://github.com/kebede-gh/mars"
+
+[tool.setuptools.packages.find]
+include = ["mars*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

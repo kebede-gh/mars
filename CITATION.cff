@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the benchmark, please cite MARS."
+type: software
+title: "MARS: Contract-Governed Auditable Execution for Verified Cross-Chain Analytics"
+repository-code: "https://github.com/kebede-gh/mars"
+license: MIT
+authors:
+  - given-names: Hirpesa Kebede
+    family-names: Gutema
+  - given-names: Sangeen
+    family-names: Khan
+  - given-names: Md Monjurul
+    family-names: Karim
+  - given-names: Qiang
+    family-names: Qu
+  - given-names: Jun
+    family-names: Tan

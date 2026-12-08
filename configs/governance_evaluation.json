@@ -1,0 +1,20 @@
+{
+  "evaluation_id": "mars_governance",
+  "random_seed": 20261113,
+  "study_config": "configs/study.json",
+  "completed_release": "artifacts/study_release",
+  "output": "storage/governance_evaluation",
+  "development_parents_per_family": 3,
+  "test_parents_per_family": 3,
+  "methods": ["mars", "direct", "eager", "mars_schema_verifier", "mars_raw_reads"],
+  "variants": ["clean", "valid_alternative", "trusted_packet_tamper", "stale_response", "extra_scope", "partial_response", "report_binding", "decision_inversion", "numeric_operand", "out_of_scope_citation", "provenance_binding", "contradictory_claims"],
+  "plan_variants": ["plan_clean", "plan_valid_alternative", "plan_wrong_operation", "plan_unavailable", "plan_document", "plan_version", "plan_qos"],
+  "timing_methods": ["mars", "direct", "eager"],
+  "workers": [1, 2, 4],
+  "repetitions": 3,
+  "bootstrap_samples": 10000,
+  "gap_rate_grid": [0.0, 0.2, 0.4, 0.6, 0.8],
+  "single_chain_share_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "evidence_status": "development_exposed_service_diagnostics",
+  "expansion_policy": "One fixed development screen and one fixed diagnostic set. Report ties, misses and component effects; do not enlarge the campaign to seek superiority."
+}

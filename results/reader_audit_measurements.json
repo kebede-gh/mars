@@ -1,0 +1,6186 @@
+{
+  "timing": [
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3389090
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 3475216
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 7197047
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2401875
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2858472
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 6194385
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1939965
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1892291
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 3147814
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3070084
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3089127
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 6057166
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2999937
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3070616
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 6175261
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1753031
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1740561
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2991451
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5894724
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 8684438
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 10489146
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1291615
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1222660
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2242951
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2588802
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1854087
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3629238
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1487420
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1499904
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2488745
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 4023252
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3330101
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5181807
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1045894
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1027511
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 2018432
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3252834
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2435808
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4326911
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5372535
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5784715
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 8592165
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2009085
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2329702
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3665266
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1368575
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1370766
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2290942
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5406073
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6382085
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9390832
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2003413
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2698163
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 4268028
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2393840
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2461795
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4678831
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1285576
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1257039
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2157356
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1269113
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1147357
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2034345
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1356664
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1381477
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2240891
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2326747
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2401659
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4981032
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 977459
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 998693
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1769322
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 7329162
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5482459
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 9818186
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2278825
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1871614
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3928775
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2328949
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 3278869
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4309927
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2920605
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 3658664
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4419538
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1728560
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1749358
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3247244
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3976131
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3143379
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 4923637
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2328577
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2548902
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4072447
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6661713
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5823849
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9760915
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1351592
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1358619
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2347494
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2343505
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2465675
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 5598032
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3242049
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2458992
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4114781
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3925549
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3947221
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5192191
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1221960
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1214796
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 3073530
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1821574
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1878339
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3328558
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1352707
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1268489
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 3123874
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2984951
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2643237
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4447595
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1738794
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2383873
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 4157588
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 990893
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 966959
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1820521
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6278663
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 7146239
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 10455515
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1361484
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1440725
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2311978
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2731248
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2140043
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 4568072
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1987322
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2045103
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3588548
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1347034
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1374324
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 3281191
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1365769
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1384924
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2237629
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2339739
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2387542
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 5028339
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 961735
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 974983
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1856301
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5409221
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6048139
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 9706966
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1821215
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1777990
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 4645619
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3850089
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2417978
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4326878
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1151688
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1172769
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2126285
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1257835
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1268465
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2147035
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6509415
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5535781
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9927538
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3318107
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 4095551
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5531133
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2582854
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2584920
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4523693
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2614042
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2569124
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 5547036
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1803339
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1764360
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3719157
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 4
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1370596
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1359583
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 3266635
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2044971
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2522273
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 4050902
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1021971
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1052445
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 2844673
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1339318
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1352405
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2293489
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3256930
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3046236
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 5644202
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6330738
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6095464
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 10622960
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3502517
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 3549676
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4686692
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3763072
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3259304
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 6121062
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3236052
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1872917
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3356888
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5393106
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6394001
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 8740837
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2330722
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2430591
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 5653221
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2353740
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2355917
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 5006162
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1205854
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1228015
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 3093172
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1808677
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1779760
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3298999
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1370154
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1420137
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 3151169
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 5
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1801118
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1777568
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3185145
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1163682
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1149684
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2082390
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3311686
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2387657
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4095580
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3699184
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 4169101
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5007172
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2879942
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2915333
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3719657
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1099330
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1032072
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1882010
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2408115
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2511708
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4807577
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1445575
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 2370066
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2428318
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5462801
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6466601
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 8812026
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3100734
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2385848
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 5134218
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1306957
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1263147
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2227013
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3342019
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2947368
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4788280
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5454443
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5516630
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9399645
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1361160
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1355864
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 3304461
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1746028
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1879998
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3738565
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 6
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1410459
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1302050
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 3149353
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1488311
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1814641
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2407903
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2807982
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2224355
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 4810288
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2464546
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2565030
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4437251
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1851695
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 3349515
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3961009
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5796610
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 7661985
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 10072571
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5740435
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5982430
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 10682030
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 970883
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1016204
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1831973
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3054222
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 4562150
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 4922856
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2355186
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 3292075
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4651284
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1391048
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1363895
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2281043
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3460041
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2932858
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4764376
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2365037
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2371495
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4637004
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1370763
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1359761
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2297504
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1745710
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2680342
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3867725
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 7
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2012881
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2180854
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3655776
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3349548
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2933894
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4856044
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 971935
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 992836
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1759092
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2913484
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2471555
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 5651608
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1446874
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1366914
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2272143
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2866751
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2367690
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4685555
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6036205
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5486336
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 9422925
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 4084831
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3116358
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 6610805
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2087730
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1181453
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2043814
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5990169
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 7052556
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 8573476
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2538404
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2723584
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4439374
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1351148
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1381812
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2294263
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2307344
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1795099
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 4164101
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1743220
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1750105
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3130347
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1255196
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1259516
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2173824
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 8
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1869900
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1063808
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1761987
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2491247
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2472953
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4844176
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1359012
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1435396
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 3217539
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3091741
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2382667
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4704606
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2731266
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2368940
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4188287
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5424027
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6842228
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9459819
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3391621
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3378893
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5027512
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2309445
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1760222
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 4757956
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3046900
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2553172
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 5410743
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1739030
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2121965
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3670309
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1159472
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1712537
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 3217280
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1353593
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1352772
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2312986
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5377747
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6281880
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 10407490
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3002140
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2049266
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3588690
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1264613
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1281428
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2171709
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 9
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2871925
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2652259
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3563365
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2838388
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3354699
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4081304
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2409606
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1767121
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3191128
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1810357
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1830274
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 4189365
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1033806
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1000246
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1887636
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1451493
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1766806
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2961462
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3214253
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 4236899
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5295901
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1248911
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 2004781
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2109963
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2764756
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2536583
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4183775
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 8222041
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6513381
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 8944149
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2438358
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2660127
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 5072330
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5995820
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5626705
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 9733401
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1422026
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1351772
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2396801
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3578751
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 3210025
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4674533
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1267320
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1260806
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2253451
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 10
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2595909
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2989235
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 4541862
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5892490
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 5923390
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 10349251
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2741379
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2706169
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4989006
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2488544
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2464933
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 5159859
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 8148309
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2417651
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 5353582
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2075223
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1465829
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 3401668
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6215664
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6402125
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 10004647
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2283248
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2443736
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 5671390
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1453355
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1349248
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2296395
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1714393
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2239482
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 4143818
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1256357
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1148879
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2096676
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2444805
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 1779737
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 4491669
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3069293
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3244661
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 4919779
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2255767
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1428161
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 2322580
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1005323
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 976526
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1754703
+        }
+      },
+      "order": [
+        "direct",
+        "mars",
+        "direct_logged"
+      ],
+      "repetition": 11
+    },
+    {
+      "case": "A15",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1266451
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1252507
+        },
+        "mars": {
+          "audit_bytes": 16740,
+          "wall_ns": 2141678
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A08",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 5795449
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 7306304
+        },
+        "mars": {
+          "audit_bytes": 90059,
+          "wall_ns": 9558808
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A07",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 955960
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 993270
+        },
+        "mars": {
+          "audit_bytes": 12016,
+          "wall_ns": 1743696
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A05",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1142267
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1158412
+        },
+        "mars": {
+          "audit_bytes": 18015,
+          "wall_ns": 2024437
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A09",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3542090
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2433112
+        },
+        "mars": {
+          "audit_bytes": 26101,
+          "wall_ns": 3445213
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A11",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2438821
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 2506701
+        },
+        "mars": {
+          "audit_bytes": 28965,
+          "wall_ns": 4414762
+        }
+      },
+      "order": [
+        "mars",
+        "direct_logged",
+        "direct"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A02",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2586945
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2544346
+        },
+        "mars": {
+          "audit_bytes": 38555,
+          "wall_ns": 4639070
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A13",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 1415239
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1354029
+        },
+        "mars": {
+          "audit_bytes": 16830,
+          "wall_ns": 3145694
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A06",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3003259
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3111543
+        },
+        "mars": {
+          "audit_bytes": 34432,
+          "wall_ns": 5281281
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A14",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 3323505
+        },
+        "direct_logged": {
+          "audit_bytes": 489,
+          "wall_ns": 3308615
+        },
+        "mars": {
+          "audit_bytes": 28755,
+          "wall_ns": 4125294
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A03",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2260896
+        },
+        "direct_logged": {
+          "audit_bytes": 2,
+          "wall_ns": 1414747
+        },
+        "mars": {
+          "audit_bytes": 19331,
+          "wall_ns": 2331475
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A12",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2420521
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2590545
+        },
+        "mars": {
+          "audit_bytes": 35613,
+          "wall_ns": 4165032
+        }
+      },
+      "order": [
+        "direct_logged",
+        "mars",
+        "direct"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A04",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 6229120
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 6665326
+        },
+        "mars": {
+          "audit_bytes": 90073,
+          "wall_ns": 9971517
+        }
+      },
+      "order": [
+        "mars",
+        "direct",
+        "direct_logged"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A01",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2131094
+        },
+        "direct_logged": {
+          "audit_bytes": 355,
+          "wall_ns": 2654963
+        },
+        "mars": {
+          "audit_bytes": 25870,
+          "wall_ns": 3802333
+        }
+      },
+      "order": [
+        "direct",
+        "direct_logged",
+        "mars"
+      ],
+      "repetition": 12
+    },
+    {
+      "case": "A10",
+      "measurements": {
+        "direct": {
+          "audit_bytes": 0,
+          "wall_ns": 2197353
+        },
+        "direct_logged": {
+          "audit_bytes": 245,
+          "wall_ns": 2716959
+        },
+        "mars": {
+          "audit_bytes": 25999,
+          "wall_ns": 3156273
+        }
+      },
+      "order": [
+        "direct_logged",
+        "direct",
+        "mars"
+      ],
+      "repetition": 12
+    }
+  ],
+  "trials": [
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A02",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A12",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A05",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A05",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A05",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A11",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A14",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A15",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A15",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A15",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A01",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A06",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A07",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A07",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A07",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A08",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A04",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 2,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A13",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A13",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A13",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A09",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "stale_response"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "extra_scope"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "partial_response"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "report_binding"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A10",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": false,
+          "reader_calls": 1,
+          "replays": 1
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    },
+    {
+      "case": "A03",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "clean"
+    },
+    {
+      "case": "A03",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "valid_alternative"
+    },
+    {
+      "case": "A03",
+      "results": {
+        "direct": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "direct_logged": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        },
+        "mars": {
+          "final_joint_correct": true,
+          "initial_joint_correct": true,
+          "reader_calls": 0,
+          "replays": 0
+        }
+      },
+      "variant": "numeric_operand"
+    }
+  ]
+}

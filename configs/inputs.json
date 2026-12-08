@@ -1,0 +1,76 @@
+{
+  "analytical_frozen_file_count": 12,
+  "canonical_binding_manifest": "storage/run/normalization_report.json",
+  "purpose": "SHA-256 bindings for the controlled source collection",
+  "release_inventory": [
+    {
+      "expected_sha256": "fadef89a32e61d282f6e9d27f9aef4084ad190d6e5cee817b9cdcdccbb8a59e8",
+      "path": "storage/benchmark/benchmark_freeze.sha256"
+    },
+    {
+      "expected_sha256": "8fe7cdf25a9b700683306787d6c8df16457212f97cca450e33f2e83afc8d25c8",
+      "path": "storage/benchmark/gold/gold_cases.jsonl"
+    },
+    {
+      "expected_sha256": "79fc9ea71281d22bfce2a31aefc1e0ebd69deb6cd3f946e350a1da9ea8df1649",
+      "path": "storage/benchmark/manifest.json"
+    },
+    {
+      "expected_sha256": "830128b97ac3b449690eab52916bab93888409965cee019e6ee0ddfb8a448182",
+      "path": "storage/source/source_manifest.json"
+    }
+  ],
+  "required": {
+    "artifacts/release/tables/case_metrics.parquet": "6665403e451dcebddc3c3706913b4db00ab0a6478ae5e97affaa0cbdbd6a9d5d",
+    "artifacts/release/tables/explanation_validation.json": "5cc191e065e8f32447a604dac48c5ac926dbf1f00769ca6466e0a261f12b9303",
+    "configs/benchmark_protocol.json": "d927089f916f8671a89cc40c2bebc5aa691ce06a9b179c0d4eb21b0ce463cbbd",
+    "mars/data/canonical/canonical_bridge_episodes.parquet": "cf58a20c9b26083ad5e6e759c3bb9969978218888ddbc95c252e6e40d7000267",
+    "mars/data/canonical/canonical_transactions.parquet": "e2e20f9e5980d0527010bb470845e7aa5174eaed0783128a03e191a89bc341ff",
+    "mars/data/canonical/canonical_transfers.parquet": "ca2d4e6791843d1d622f8eb3d9b65e7933dd667d201141bc5adab2cf8ee4d1b5",
+    "storage/benchmark/annotation/adjudication.jsonl": "6b958c93d3062be697fe04dc7cf26cab0d9b2c1000287ed38788dc705109f67a",
+    "storage/benchmark/annotation/annotator_a.jsonl": "b8883c770466317a679041d9275b1d0778a0096fed152fa95ecd4e7bed550f98",
+    "storage/benchmark/annotation/annotator_b.jsonl": "3924d5bc4f19fd24dfe030b1abd3678c21fbdf37ed6152b0bf68ed71c18c46e3",
+    "storage/benchmark/benchmark_freeze.sha256": "fadef89a32e61d282f6e9d27f9aef4084ad190d6e5cee817b9cdcdccbb8a59e8",
+    "storage/benchmark/coordinator_only/gold_cases.jsonl": "5d00b98ccd519e5f17372e719c3d5f903ce71acb344205bd938df9a55d3dc428",
+    "storage/benchmark/evaluator/cases.jsonl": "293500987675130583bfaae39ba906b1f70bba8bd45ebf4516160c93de5d873a",
+    "storage/benchmark/explanation_review/coordinator_only/explanation_review_manifest.jsonl": "bffe6e37125b51b875787c2e1fa2a3c9ce6c7d2dabbfb0175a3a5d3b892ab1c7",
+    "storage/benchmark/explanation_review/explanation_human_ratings.jsonl": "314d4ad86bb3e4b3b29cf97ab2bb678b62baaa993bb14412ee1ca2583c65a0fe",
+    "storage/benchmark/explanation_review/explanation_review_packets.jsonl": "d129fd7892980cdd5411d5817e02ee93607c19a9e3754c7cc1b21b4e86e300b0",
+    "storage/benchmark/gold/gold_cases.jsonl": "8fe7cdf25a9b700683306787d6c8df16457212f97cca450e33f2e83afc8d25c8",
+    "storage/benchmark/manifest.json": "79fc9ea71281d22bfce2a31aefc1e0ebd69deb6cd3f946e350a1da9ea8df1649",
+    "storage/benchmark/robustness/coordinator_only/cases.jsonl": "310a0cd86febb59ef6847f136f3f77391bc946305d3af240a02cd8c07c026bec",
+    "storage/benchmark/training/annotator_a.jsonl": "fa6b4c7bf9c804bd754a93b3c2c2ad9c99a179c1ec3c2f32b46df3f4c5564fe8",
+    "storage/benchmark/training/annotator_b.jsonl": "c5f07db42c8be51b0ce079dff5c83ea750899730125b915f28cadcf02e058479",
+    "storage/benchmark/training/cases.jsonl": "d690adfd3696ce677c3ee727c9b334c7c6649eb2ed26ffb7e7d1611910630c87",
+    "storage/benchmark/training/coordinator_only/answer_key.jsonl": "7bae729e653ff9336e60df074256eca096f35a8ff27b33022883c572fedcf3c3",
+    "storage/run/normalization_report.json": "c1295339853a90d35bccdd7e47f41e6e9504afd4229865a07319327692432a3a",
+    "storage/run/results.sqlite": "d5e88d7e64d7e5b0850b2921af04fd703614e0890f0ec15a74d98d6796977109",
+    "storage/run/source_registry.json": "c6e73e1a8929af54b35bfe908c56645dc163af5b3552b08dadfedc95a9eb9129",
+    "storage/semantic_composition/benchmark/annotation/adjudication.jsonl": "535b52b111a79d5e615ef40bbc73e736177ee983e6c8e9f3debae70cc436ab7d",
+    "storage/semantic_composition/benchmark/annotation/annotator_a.jsonl": "742039d70ba3f631458268b3d904f2f24cd0ce99c9e1cf57c75065c0b731a894",
+    "storage/semantic_composition/benchmark/annotation/annotator_b.jsonl": "1c5674104b9e14308181c488a8e4a48f67daf4d6e3527503c432b017f6923d67",
+    "storage/semantic_composition/benchmark/annotation/cases.jsonl": "f9f70db01b961102a802854ebd00586003943a4d88df74e9549d230ad1d9b826",
+    "storage/semantic_composition/benchmark/annotation/preliminary.jsonl": "66579feae38536583cbd12340cd0858c6c51e87135fb86b8ffb30a12027ae2ac",
+    "storage/semantic_composition/benchmark/composition_freeze.json": "e0637812fdec1fd026eff1d295c64dcf40c4f02bff24617c3d612be9ce5985f3",
+    "storage/semantic_composition/benchmark/composition_freeze.sha256": "2497fe09ee7717cf5259f749e26d5a7773b5a9701c5b0d7a1a2c603539531004",
+    "storage/semantic_composition/benchmark/evaluator/cases.jsonl": "d814c34ba515b7cf08aa2974cc3c297898f46dbcc1a8c63fc06b0de97d41b8b9",
+    "storage/semantic_composition/benchmark/gold/gold_cases.jsonl": "ad3ab15e5296871c4a578b0a38d1ef74984db7f44f824d0696d8fc53827cd87a",
+    "storage/semantic_composition/benchmark/manifest.json": "cea0de73f29d6200e3e67488450d597c42f21258bfdd06b70efa12b70c8c5259",
+    "storage/semantic_composition/benchmark/robustness/cases.jsonl": "89ed589cfaf7798ee7535cbefe52c03252462a4ca853c92ea27c0f2753aeebfe",
+    "storage/semantic_composition/benchmark/robustness/coordinator_only/gold.jsonl": "a6b8bd9fc3aa760a4bb8e9f19d236b1adcec6e4ab110e54b197df8b1a754ac01",
+    "storage/semantic_composition/benchmark/training/annotator_a.jsonl": "d5b62ed4e5c54008ca950e669d554fa4ff146dbb993e5a9956a8ca78c73c3e34",
+    "storage/semantic_composition/benchmark/training/annotator_b.jsonl": "96f90cfe33be26a820a06d817d860335ea12d9523329b57c541c552423b439cb",
+    "storage/semantic_composition/benchmark/training/cases.jsonl": "1d213a0a6f1180a089c099adc3c659c860b0b79f258d6a8c4c665b079d849c78",
+    "storage/semantic_composition/benchmark/training/coordinator_only/answer_key.jsonl": "e81e4e8d4d5684da2554fc686faa677c95f7326a4221b034951308f1eff533ff",
+    "storage/semantic_composition/benchmark/training/review_cases.jsonl": "7b239d25dec3d66da7822adec0d2c45e61edf492bb9d628d8ec6877044364a76",
+    "storage/semantic_composition/benchmark/training/training_agreement.json": "28559808a939853be963846865f12e5d9f8fcd41bd8b6c350a0e7386f67889f6",
+    "storage/semantic_composition/registry/document_manifest.json": "17c8d9d4b903ae67a617660197ac522500231310300514f76c4777718a883f24",
+    "storage/semantic_composition/registry/service_registry.json": "41e7766c132ee5d8433990097dfa0f5f6653fd7b1eef626eec3c25f404c6202c",
+    "storage/source/bridge_episodes.parquet": "4d1ef27020fdba39f2abbbaa04c17e0d995e668ffa89c651def092d98e9b307b",
+    "storage/source/ethereum_transactions.parquet": "324643a13cfedea9dd6b2a87fe432e381f74616b8f9aa11409cbbfa75a74ba50",
+    "storage/source/ethereum_transfers.parquet": "51ae6d1ffa29af9bd7e645ef38dd5cdeb88d8e895513b3f3a94f51c8f71a3a95",
+    "storage/source/solana_transactions.parquet": "513981b279861b4ee59d4a322cea3a02095d02976945bfc3be43e31436452c48",
+    "storage/source/solana_transfers.parquet": "0afd2961651bd04ccef6af9b9fa47dfbff9b6cf6a9d9713e103132e0e898b6df",
+    "storage/source/source_manifest.json": "830128b97ac3b449690eab52916bab93888409965cee019e6ee0ddfb8a448182"
+  }
+}

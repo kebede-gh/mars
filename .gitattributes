@@ -1,0 +1,4 @@
+# Keep the bytes recorded in SHA256SUMS on every checkout.
+* -text
+*.pdf binary
+*.gz binary

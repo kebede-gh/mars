@@ -1,0 +1,50 @@
+{
+  "interrater_normalized_mae": 0.08055555555555556,
+  "mean_scores_1_to_5": {
+    "analytical_usefulness": 4.683333333333334,
+    "citation_relevance": 5.0,
+    "clarity": 4.7,
+    "correctness": 5.0,
+    "coverage": 4.416666666666667,
+    "qualification": 4.933333333333334
+  },
+  "normalized_mean_quality": 0.9472222222222223,
+  "rating_count": 120,
+  "sample_composition": {
+    "account_profile_similarity": {
+      "insufficient": 6,
+      "negative": 3,
+      "positive": 3
+    },
+    "bridge_completion_verification": {
+      "insufficient": 6,
+      "negative": 3,
+      "positive": 3
+    },
+    "bridge_transaction_association": {
+      "insufficient": 6,
+      "negative": 2,
+      "positive": 4
+    },
+    "directional_bridge_flow_shift": {
+      "insufficient": 6,
+      "negative": 3,
+      "positive": 3
+    },
+    "large_transfer_qualification": {
+      "insufficient": 6,
+      "negative": 3,
+      "positive": 3
+    }
+  },
+  "sample_count": 60,
+  "source_group_bootstrap_95_ci": [
+    0.9251412429378533,
+    0.9631147540983606
+  ],
+  "source_group_count": 20,
+  "thresholds": {
+    "normalized_mae": 0.25,
+    "normalized_quality": 0.8
+  }
+}

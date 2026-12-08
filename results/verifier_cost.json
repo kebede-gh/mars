@@ -1,0 +1,391 @@
+{
+  "by_variant": {
+    "clean": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 15,
+      "request": {
+        "full": {
+          "median_ms": 4.162381,
+          "p95_ms": 9.872606
+        },
+        "paired_median_full_minus_schema_only_ms": 0.2931155,
+        "schema_only": {
+          "median_ms": 3.9208855,
+          "p95_ms": 9.331264800000001
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.724057,
+          "p95_ms": 3.6147283
+        },
+        "paired_median_full_minus_schema_only_ms": 0.2793575,
+        "schema_only": {
+          "median_ms": 0.4803825,
+          "p95_ms": 3.3245914500000002
+        }
+      }
+    },
+    "contradictory_claims": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 0,
+        "stage_accepted": 0,
+        "structured_rejection": 15,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 0,
+      "request": {
+        "full": {
+          "median_ms": 4.2348755,
+          "p95_ms": 9.7943096
+        },
+        "paired_median_full_minus_schema_only_ms": 0.278628,
+        "schema_only": {
+          "median_ms": 4.0774245,
+          "p95_ms": 9.0828051
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 15,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.7124275,
+          "p95_ms": 3.5200429
+        },
+        "paired_median_full_minus_schema_only_ms": 0.280521,
+        "schema_only": {
+          "median_ms": 0.503118,
+          "p95_ms": 3.2084323500000003
+        }
+      }
+    },
+    "decision_inversion": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 5,
+        "injected_fault_released": 0,
+        "released": 0,
+        "stage_accepted": 0,
+        "structured_rejection": 10,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 0,
+      "request": {
+        "full": {
+          "median_ms": 4.029237,
+          "p95_ms": 9.92530535
+        },
+        "paired_median_full_minus_schema_only_ms": 0.280188,
+        "schema_only": {
+          "median_ms": 3.810878,
+          "p95_ms": 9.350267800000001
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 5,
+        "injected_fault_released": 10,
+        "released": 10,
+        "stage_accepted": 10,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 10
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.7000045,
+          "p95_ms": 3.7528174
+        },
+        "paired_median_full_minus_schema_only_ms": 0.263301,
+        "schema_only": {
+          "median_ms": 0.4605585,
+          "p95_ms": 3.31837135
+        }
+      }
+    },
+    "numeric_operand": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 0,
+        "stage_accepted": 0,
+        "structured_rejection": 15,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 0,
+      "request": {
+        "full": {
+          "median_ms": 4.3654355,
+          "p95_ms": 10.023003300000001
+        },
+        "paired_median_full_minus_schema_only_ms": 0.3121815,
+        "schema_only": {
+          "median_ms": 4.044819,
+          "p95_ms": 9.559117650000001
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 15,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 15
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.7579765,
+          "p95_ms": 3.6807558
+        },
+        "paired_median_full_minus_schema_only_ms": 0.2811485,
+        "schema_only": {
+          "median_ms": 0.483587,
+          "p95_ms": 3.39878965
+        }
+      }
+    },
+    "out_of_scope_citation": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 0,
+        "stage_accepted": 0,
+        "structured_rejection": 15,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 0,
+      "request": {
+        "full": {
+          "median_ms": 4.160123,
+          "p95_ms": 9.85776515
+        },
+        "paired_median_full_minus_schema_only_ms": 0.298194,
+        "schema_only": {
+          "median_ms": 3.9812905,
+          "p95_ms": 9.2844814
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 15,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 15
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.704522,
+          "p95_ms": 3.6305939
+        },
+        "paired_median_full_minus_schema_only_ms": 0.276429,
+        "schema_only": {
+          "median_ms": 0.47632,
+          "p95_ms": 3.29217495
+        }
+      }
+    },
+    "provenance_binding": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 0,
+        "stage_accepted": 0,
+        "structured_rejection": 15,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 0,
+      "request": {
+        "full": {
+          "median_ms": 4.223723,
+          "p95_ms": 9.824762300000002
+        },
+        "paired_median_full_minus_schema_only_ms": 0.33645,
+        "schema_only": {
+          "median_ms": 3.9412365,
+          "p95_ms": 9.607715449999999
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 15,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.7243885,
+          "p95_ms": 3.6676196
+        },
+        "paired_median_full_minus_schema_only_ms": 0.27787,
+        "schema_only": {
+          "median_ms": 0.4926655,
+          "p95_ms": 3.3423620499999998
+        }
+      }
+    },
+    "valid_alternative": {
+      "fixtures": 15,
+      "full": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "parents": 15,
+      "public_output_matches": 15,
+      "request": {
+        "full": {
+          "median_ms": 4.1745165,
+          "p95_ms": 9.8655744
+        },
+        "paired_median_full_minus_schema_only_ms": 0.289709,
+        "schema_only": {
+          "median_ms": 3.995184,
+          "p95_ms": 9.40359945
+        }
+      },
+      "schema_only": {
+        "clean_false_rejection": 0,
+        "exceptions": 0,
+        "injected_fault_released": 0,
+        "released": 15,
+        "stage_accepted": 15,
+        "structured_rejection": 0,
+        "unsupported_claim_released": 0
+      },
+      "source_groups": 13,
+      "timed_pairs": 180,
+      "verifier": {
+        "full": {
+          "median_ms": 0.716996,
+          "p95_ms": 3.67837185
+        },
+        "paired_median_full_minus_schema_only_ms": 0.271081,
+        "schema_only": {
+          "median_ms": 0.489283,
+          "p95_ms": 3.40081555
+        }
+      }
+    }
+  },
+  "fault_clock": "synthetic mutation is inside fault request time and outside verifier-stage time",
+  "injected_faults": {
+    "fixtures": 75,
+    "full": {
+      "clean_false_rejection": 0,
+      "exceptions": 5,
+      "injected_fault_released": 0,
+      "released": 0,
+      "stage_accepted": 0,
+      "structured_rejection": 70,
+      "unsupported_claim_released": 0
+    },
+    "parents": 15,
+    "public_output_matches": 0,
+    "request": {
+      "full": {
+        "median_ms": 4.1887475,
+        "p95_ms": 9.9161097
+      },
+      "paired_median_full_minus_schema_only_ms": 0.298194,
+      "schema_only": {
+        "median_ms": 3.952632,
+        "p95_ms": 9.399061300000001
+      }
+    },
+    "schema_only": {
+      "clean_false_rejection": 0,
+      "exceptions": 5,
+      "injected_fault_released": 70,
+      "released": 70,
+      "stage_accepted": 70,
+      "structured_rejection": 0,
+      "unsupported_claim_released": 40
+    },
+    "source_groups": 13,
+    "timed_pairs": 900,
+    "verifier": {
+      "full": {
+        "median_ms": 0.707926,
+        "p95_ms": 3.6802243
+      },
+      "paired_median_full_minus_schema_only_ms": 0.2756385,
+      "schema_only": {
+        "median_ms": 0.482825,
+        "p95_ms": 3.32541475
+      }
+    }
+  },
+  "method_invocations": 2520,
+  "outcome_unit": "one parent-variant fixture; repeated measurements do not increase outcome counts",
+  "primary_timing": "unmodified clean offline requests, full minus schema-only",
+  "protocol_hash": "fb7ae19f1c71947cc51917fd0842b9404d4beafa0d58484b3ccd4dea964ff7d8",
+  "repetitions": 12,
+  "request_clock": "in-process analytical driver including audit receipts and Composer; no network or persistence",
+  "scope": "Fixed previously studied parents. One request at a time. No new annotations, live RPC or models.",
+  "test_parents": 15,
+  "timed_pairs": 1260,
+  "valid": true
+}

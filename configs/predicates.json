@@ -1,0 +1,41 @@
+{
+  "schema": "mars-public-predicate-contracts",
+  "scope": "Service-wide specifications; no case identifiers, labels, reference plans or outcome-derived exceptions. Exact citations establish provenance, not semantic truth.",
+  "services": {
+    "mars.association.analyze": {
+      "operation": "episode_membership",
+      "predicate": "Determine whether specified source and destination transactions belong to the same protocol-grounded bridge episode.",
+      "operands": ["source transaction", "destination transaction", "protocol episode observations"],
+      "request_patterns": ["\\bsame (?:protocol[- ]grounded )?(?:bridge )?episode\\b", "\\b(?:association|associate|linked|correspond(?:ing)?)\\b"],
+      "missing_operand_policy": "Return evidence insufficiency; do not infer a negative association."
+    },
+    "mars.completion.analyze": {
+      "operation": "completion_rank",
+      "predicate": "Determine whether observed bridge-completion latency ranks in the faster half of its specified comparison cohort.",
+      "operands": ["source and destination observation times", "completion comparison cohort"],
+      "request_patterns": ["\\bfaster half\\b", "\\bcompletion (?:latency|rank|cohort)\\b", "\\blatency\\b"],
+      "missing_operand_policy": "Return evidence insufficiency when timestamps or the comparison cohort are absent."
+    },
+    "mars.profile.analyze": {
+      "operation": "transfer_consistency",
+      "predicate": "Compare asset identity and USD-amount consistency between two specified transfers; this is not an ownership or episode-membership test.",
+      "operands": ["two transfer observations", "asset identities", "USD amounts"],
+      "request_patterns": ["\\b(?:consisten(?:t|cy)|similar(?:ity)?)\\b", "\\btransfer[- ]characteristic\\b", "\\bprofile\\b"],
+      "missing_operand_policy": "A missing comparison transfer is analytical insufficiency, not permission to select another operation."
+    },
+    "mars.flow.analyze": {
+      "operation": "event_rate_comparison",
+      "predicate": "Compare completed-bridge event rates in specified consecutive time windows and directions; no value-flow or causal inference is implied.",
+      "operands": ["completed event counts", "window durations", "protocol and direction"],
+      "request_patterns": ["\\bevent[- ]rates?\\b", "\\b(?:later|earlier|consecutive)\\b.*\\bwindow", "\\b(?:flow|activity) (?:shift|comparison)\\b"],
+      "missing_operand_policy": "Return evidence insufficiency when event counts, durations or required windows are missing."
+    },
+    "mars.large_transfer.analyze": {
+      "operation": "relative_value_qualification",
+      "predicate": "Qualify a source transfer's USD value against the specified cohort-relative percentile threshold.",
+      "operands": ["source-transfer USD value", "complete valuation cohort", "percentile threshold"],
+      "request_patterns": ["\\b(?:percentile|90th|threshold)\\b", "\\blarge[- ]transfer\\b"],
+      "missing_operand_policy": "Return evidence insufficiency for missing USD valuation or an incomplete reference cohort."
+    }
+  }
+}

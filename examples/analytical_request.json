@@ -1,0 +1,50 @@
+{
+  "evidence_packet": {
+    "source_records": [
+      {
+        "source_chain": "ethereum",
+        "source_id": "aggregate_window",
+        "source_row_id": "window",
+        "source_tx": "0xa",
+        "source_tx_uid": "ethereum:0xa"
+      }
+    ],
+    "task_evidence": {
+      "activity_shift": {
+        "aggregate_ref": "window",
+        "earlier_activity_rate_per_second": 1.0,
+        "events_per_subwindow": 4,
+        "later_activity_rate_per_second": 2.0,
+        "relative_activity_shift": 1.0,
+        "source_row_refs": [
+          "aggregate_window:window"
+        ]
+      }
+    }
+  },
+  "evidence_packet_hash": "6f0a578caf329976e66a99d261d667f3ec23d8b2cf620fc9f1a2e57151040a11",
+  "query": "Did the completed event rate increase?",
+  "query_id": "example",
+  "task_spec": {
+    "admissible_evidence_types": [],
+    "assets": [],
+    "direction": "unknown",
+    "expected_output_kind": "structured_summary",
+    "immutable_identifiers": [],
+    "intent": "cross_chain_analysis",
+    "parser_notes": [],
+    "required_agents": [],
+    "route_reason_codes": [],
+    "source_capability_requirements": [],
+    "strict_evidence_scope": true,
+    "target_address_pairs": [],
+    "target_addresses": [],
+    "target_transactions": [
+      "ethereum:0xa"
+    ],
+    "target_tx_pairs": [],
+    "task_family": "directional_bridge_flow_shift",
+    "thresholds": {},
+    "time_range": {}
+  }
+}

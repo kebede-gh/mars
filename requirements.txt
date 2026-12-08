@@ -1,0 +1,10 @@
+pydantic==2.13.4
+python-dotenv==1.2.2
+pandas==2.3.3
+numpy==2.2.6
+pyarrow==24.0.0
+matplotlib==3.10.9
+fastapi==0.140.13
+uvicorn==0.51.0
+pytest==9.1.1
+httpx==0.28.1

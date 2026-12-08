@@ -1,0 +1,114 @@
+{
+  "citation_classes": {
+    "dev/direct": {
+      "delivered_explicit_lineage": 122,
+      "exact_reference": 338,
+      "same_witness_alternative": 620
+    },
+    "dev/eager": {
+      "delivered_explicit_lineage": 122,
+      "exact_reference": 338,
+      "same_witness_alternative": 620
+    },
+    "dev/mars": {
+      "delivered_explicit_lineage": 122,
+      "exact_reference": 338,
+      "same_witness_alternative": 620
+    },
+    "test/direct": {
+      "delivered_explicit_lineage": 182,
+      "exact_reference": 507,
+      "same_witness_alternative": 930
+    },
+    "test/eager": {
+      "delivered_explicit_lineage": 182,
+      "exact_reference": 507,
+      "same_witness_alternative": 930
+    },
+    "test/mars": {
+      "delivered_explicit_lineage": 182,
+      "exact_reference": 507,
+      "same_witness_alternative": 930
+    },
+    "validation/direct": {
+      "delivered_explicit_lineage": 61,
+      "exact_reference": 169,
+      "same_witness_alternative": 310
+    },
+    "validation/eager": {
+      "delivered_explicit_lineage": 61,
+      "exact_reference": 169,
+      "same_witness_alternative": 310
+    },
+    "validation/mars": {
+      "delivered_explicit_lineage": 61,
+      "exact_reference": 169,
+      "same_witness_alternative": 310
+    }
+  },
+  "macro_citation_metrics": {
+    "dev/direct": {
+      "cases": 100,
+      "f1": 0.6404776102450515,
+      "harmonic_of_macro_precision_recall": 0.7255559141653634,
+      "precision": 0.5693116883116884,
+      "recall": 1.0
+    },
+    "dev/eager": {
+      "cases": 100,
+      "f1": 0.6404776102450515,
+      "harmonic_of_macro_precision_recall": 0.7255559141653634,
+      "precision": 0.5693116883116884,
+      "recall": 1.0
+    },
+    "dev/mars": {
+      "cases": 100,
+      "f1": 0.6404776102450515,
+      "harmonic_of_macro_precision_recall": 0.7255559141653634,
+      "precision": 0.5693116883116884,
+      "recall": 1.0
+    },
+    "test/direct": {
+      "cases": 150,
+      "f1": 0.6406680864355281,
+      "harmonic_of_macro_precision_recall": 0.725678948326557,
+      "precision": 0.5694632034632032,
+      "recall": 1.0
+    },
+    "test/eager": {
+      "cases": 150,
+      "f1": 0.6406680864355281,
+      "harmonic_of_macro_precision_recall": 0.725678948326557,
+      "precision": 0.5694632034632032,
+      "recall": 1.0
+    },
+    "test/mars": {
+      "cases": 150,
+      "f1": 0.6406680864355281,
+      "harmonic_of_macro_precision_recall": 0.725678948326557,
+      "precision": 0.5694632034632032,
+      "recall": 1.0
+    },
+    "validation/direct": {
+      "cases": 50,
+      "f1": 0.6404776102450518,
+      "harmonic_of_macro_precision_recall": 0.7255559141653632,
+      "precision": 0.5693116883116883,
+      "recall": 1.0
+    },
+    "validation/eager": {
+      "cases": 50,
+      "f1": 0.6404776102450518,
+      "harmonic_of_macro_precision_recall": 0.7255559141653632,
+      "precision": 0.5693116883116883,
+      "recall": 1.0
+    },
+    "validation/mars": {
+      "cases": 50,
+      "f1": 0.6404776102450518,
+      "harmonic_of_macro_precision_recall": 0.7255559141653632,
+      "precision": 0.5693116883116883,
+      "recall": 1.0
+    }
+  }
+}
