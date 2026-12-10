@@ -19,10 +19,10 @@
       "sha256": "bae6eed07d43a663b783aa97b823a285c93946c7e6bc3340f163b0f814b74d3e"
     },
     {
-      "caption": "Role and check outcomes. (a) Workload means over 150 requests. (b) Chain-output ablations by selected role. (c) Released unsupported claims in the 15-test-parent service-boundary suite.",
+      "caption": "Matched role comparisons. (a) Roles saved or percentage-point gains. (b) Pairs favoring the full system. (c) Analyst Utility loss across 54 settings. Daggers mark output-dependence checks.",
       "panels": 3,
       "path": "agent_contributions.pdf",
-      "sha256": "83704bb9640ff3b1c281e917a6a00d0df128831e69e6464770afafed53a23634"
+      "sha256": "414f35acf926ccdf8221c40351149d1d7e73186720137e03c41cc2977743eaf1"
     }
   ],
   "schema": "mars-submission-figures",
