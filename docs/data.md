@@ -16,3 +16,13 @@ The Ethereum and Solana observations were collected through Alchemy. Bridge obse
 - `runtime_measurements.csv.gz` and `runtime_batches.csv` provide 2,700 shared-process and 4,050 fresh-process request timings, with 45 batch summaries for throughput, CPU, and memory. Timing rows use a common pseudonym for each request across methods and repetitions.
 - `service_boundaries.json`, `recovery.json`, and `citation_audit.json` record the service, recovery, and citation checks.
 - `explanation_review.json` provides aggregate scores, agreement, sample composition, and the source-group interval for the fixed 60-case review.
+
+## Exact replay and upstream lookup
+
+Use [the offline replay guide](reproduction.md) for the fixed evaluation. The packet archive preserves the delivered inputs and reference outcomes byte for byte. To locate available upstream observations separately, export the already-public transaction selectors:
+
+    python scripts/export_selectors.py --output transaction_selectors.csv
+
+The command uses the public primary packets and performs no network requests. It exports Ethereum transaction hashes and case-sensitive Solana signatures, with the protocol and provider record key where available. The key names a row in the source snapshot. It is not an authenticated bridge message identifier. An empty protocol means the public record does not establish the protocol for that selector.
+
+Ethereum hashes can be queried with the transaction and receipt RPC methods. Solana signatures can be queried with the transaction RPC method. For bridge inspection, search by source transaction in [Wormholescan](https://wormholescan.io/) or use the transaction and transfer lookup links in [Allbridge](https://allbridge.io/ai/index.html). These are current lookup hints. The exact historical query code, bridge snapshot download URLs, and provider enrichment settings are unavailable, so newly retrieved observations do not reproduce the upstream corpus or replace the frozen inputs.

@@ -1,0 +1,30 @@
+{
+  "figures": [
+    {
+      "caption": "Routing and runtime. (a) Work on 150 analytical requests. (b) Fresh-process median and 95th-percentile service times. (c) Median handoff-audit time by record and persistence policy. Both timing panels use one worker.",
+      "panels": 3,
+      "path": "quality_efficiency.pdf",
+      "sha256": "3cf83acf3b20ad4b5d0feb775e186446749cbd4a0799fe19c7b9853f1038c0da"
+    },
+    {
+      "caption": "Evidence and explanation quality. (a) Destination coverage and source valuations. (b) Coauthor ratings by observed score. (c) Criterion means for both cohorts on the same 60 explanations. Rubric: 1\u20135.",
+      "panels": 3,
+      "path": "evidence_explanations.pdf",
+      "sha256": "e1f36f7da1f3e8f81ffdd8431ad1ae70f80941bd2619db17b47c8ad01fc60435"
+    },
+    {
+      "caption": "MARS service orchestration, from scoped evidence to verified release and linked execution records.",
+      "panels": 1,
+      "path": "mars_architecture.pdf",
+      "sha256": "bae6eed07d43a663b783aa97b823a285c93946c7e6bc3340f163b0f814b74d3e"
+    },
+    {
+      "caption": "Role and check outcomes. (a) Workload means over 150 requests. (b) Chain-output ablations by selected role. (c) Released unsupported claims in the 15-test-parent service-boundary suite.",
+      "panels": 3,
+      "path": "agent_contributions.pdf",
+      "sha256": "83704bb9640ff3b1c281e917a6a00d0df128831e69e6464770afafed53a23634"
+    }
+  ],
+  "schema": "mars-submission-figures",
+  "valid": true
+}

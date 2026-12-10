@@ -1,0 +1,3191 @@
+{
+  "association": {
+    "cases": 30,
+    "conditions": {
+      "association_calibrated": {
+        "all": {
+          "answerability_correct": 0.7333333333333333,
+          "cases": 30,
+          "evidence_claim_f1": 0.3333333333333333,
+          "explanation_completeness": 1.0,
+          "released_decisions": 10,
+          "required_claim_support": 0.16666666666666666,
+          "structured_decision_correct": 0.7333333333333333
+        },
+        "answerable": {
+          "answerability_correct": 0.5555555555555556,
+          "cases": 18,
+          "evidence_claim_f1": 0.5555555555555556,
+          "explanation_completeness": 1.0,
+          "released_decisions": 10,
+          "required_claim_support": 0.2777777777777778,
+          "structured_decision_correct": 0.5555555555555556
+        },
+        "insufficient": {
+          "answerability_correct": 1.0,
+          "cases": 12,
+          "evidence_claim_f1": 0.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 0,
+          "required_claim_support": 0.0,
+          "structured_decision_correct": 1.0
+        }
+      },
+      "association_time_amount": {
+        "all": {
+          "answerability_correct": 0.7333333333333333,
+          "cases": 30,
+          "evidence_claim_f1": 0.3333333333333333,
+          "explanation_completeness": 1.0,
+          "released_decisions": 10,
+          "required_claim_support": 0.13333333333333333,
+          "structured_decision_correct": 0.6666666666666666
+        },
+        "answerable": {
+          "answerability_correct": 0.5555555555555556,
+          "cases": 18,
+          "evidence_claim_f1": 0.5555555555555556,
+          "explanation_completeness": 1.0,
+          "released_decisions": 10,
+          "required_claim_support": 0.2222222222222222,
+          "structured_decision_correct": 0.4444444444444444
+        },
+        "insufficient": {
+          "answerability_correct": 1.0,
+          "cases": 12,
+          "evidence_claim_f1": 0.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 0,
+          "required_claim_support": 0.0,
+          "structured_decision_correct": 1.0
+        }
+      },
+      "direct": {
+        "all": {
+          "answerability_correct": 1.0,
+          "cases": 30,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.9833333333333333,
+          "structured_decision_correct": 1.0
+        },
+        "answerable": {
+          "answerability_correct": 1.0,
+          "cases": 18,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.9722222222222222,
+          "structured_decision_correct": 1.0
+        },
+        "insufficient": {
+          "answerability_correct": 1.0,
+          "cases": 12,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 0,
+          "required_claim_support": 1.0,
+          "structured_decision_correct": 1.0
+        }
+      },
+      "mars": {
+        "all": {
+          "answerability_correct": 1.0,
+          "cases": 30,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.9833333333333333,
+          "structured_decision_correct": 1.0
+        },
+        "answerable": {
+          "answerability_correct": 1.0,
+          "cases": 18,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.9722222222222222,
+          "structured_decision_correct": 1.0
+        },
+        "insufficient": {
+          "answerability_correct": 1.0,
+          "cases": 12,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 1.0,
+          "released_decisions": 0,
+          "required_claim_support": 1.0,
+          "structured_decision_correct": 1.0
+        }
+      },
+      "membership_lookup": {
+        "all": {
+          "answerability_correct": 1.0,
+          "cases": 30,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 0.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.75,
+          "structured_decision_correct": 1.0
+        },
+        "answerable": {
+          "answerability_correct": 1.0,
+          "cases": 18,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 0.0,
+          "released_decisions": 18,
+          "required_claim_support": 0.75,
+          "structured_decision_correct": 1.0
+        },
+        "insufficient": {
+          "answerability_correct": 1.0,
+          "cases": 12,
+          "evidence_claim_f1": 1.0,
+          "explanation_completeness": 0.0,
+          "released_decisions": 0,
+          "required_claim_support": 0.75,
+          "structured_decision_correct": 1.0
+        }
+      }
+    },
+    "lookup_citation_scope": "support of recorded membership or reported gap",
+    "tracer_status": "insufficient_archived_trace_inputs"
+  },
+  "composition_grid": {
+    "cells": [
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 18,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 144777,
+        "median_ms": {
+          "compilation_ms": 0.9235964999999999,
+          "discovery_ms": 0.7599480000000001,
+          "end_to_end_ms": 1.9567595
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 18,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 18,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 146466,
+        "median_ms": {
+          "compilation_ms": 0.9217310000000001,
+          "discovery_ms": 1.6302789999999998,
+          "end_to_end_ms": 2.8324105
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 18,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 18,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 144834,
+        "median_ms": {
+          "compilation_ms": 0.9793430000000001,
+          "discovery_ms": 1.4556095,
+          "end_to_end_ms": 2.737688
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 18,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 18,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 144757,
+        "median_ms": {
+          "compilation_ms": 0.9188175000000001,
+          "discovery_ms": 0.0654305,
+          "end_to_end_ms": 1.2691545
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 18,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 50,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 411123,
+        "median_ms": {
+          "compilation_ms": 1.743776,
+          "discovery_ms": 3.1584380000000003,
+          "end_to_end_ms": 5.728336499999999
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 50,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 412623,
+        "median_ms": {
+          "compilation_ms": 1.7376595,
+          "discovery_ms": 4.7679425,
+          "end_to_end_ms": 6.898448
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 50,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401735,
+        "median_ms": {
+          "compilation_ms": 1.8032370000000002,
+          "discovery_ms": 3.5952335,
+          "end_to_end_ms": 6.2698015
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 50,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401607,
+        "median_ms": {
+          "compilation_ms": 1.732402,
+          "discovery_ms": 0.11832100000000001,
+          "end_to_end_ms": 2.3103005
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 100,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 830215,
+        "median_ms": {
+          "compilation_ms": 3.0109345000000003,
+          "discovery_ms": 12.2340415,
+          "end_to_end_ms": 16.0852985
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 100,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 100,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 832307,
+        "median_ms": {
+          "compilation_ms": 3.1780675,
+          "discovery_ms": 13.945222000000001,
+          "end_to_end_ms": 18.7282555
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 100,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 100,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 808579,
+        "median_ms": {
+          "compilation_ms": 3.156119,
+          "discovery_ms": 8.4509295,
+          "end_to_end_ms": 12.8282025
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 100,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 100,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 808259,
+        "median_ms": {
+          "compilation_ms": 3.167885,
+          "discovery_ms": 0.220276,
+          "end_to_end_ms": 4.270588500000001
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 100,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 200,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 1655971,
+        "median_ms": {
+          "compilation_ms": 6.5804030000000004,
+          "discovery_ms": 48.5339475,
+          "end_to_end_ms": 57.16966
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 200,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 200,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 1667125,
+        "median_ms": {
+          "compilation_ms": 6.700525000000001,
+          "discovery_ms": 52.594702,
+          "end_to_end_ms": 76.1231795
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 200,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 200,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 1910902,
+        "median_ms": {
+          "compilation_ms": 6.582176499999999,
+          "discovery_ms": 22.304415,
+          "end_to_end_ms": 30.030562500000002
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 200,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "raw",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 200,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 1634107,
+        "median_ms": {
+          "compilation_ms": 5.757356,
+          "discovery_ms": 0.42268300000000003,
+          "end_to_end_ms": 8.0327195
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 200,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 6,
+        "level": 6,
+        "max_nodes": 11,
+        "max_peak_python_allocated_bytes": 411129,
+        "median_ms": {
+          "compilation_ms": 1.6772930000000001,
+          "discovery_ms": 3.7362184999999997,
+          "end_to_end_ms": 5.9304855
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 6,
+        "level": 6,
+        "max_nodes": 11,
+        "max_peak_python_allocated_bytes": 412629,
+        "median_ms": {
+          "compilation_ms": 1.6742029999999999,
+          "discovery_ms": 4.9333979999999995,
+          "end_to_end_ms": 7.100074
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 6,
+        "level": 6,
+        "max_nodes": 11,
+        "max_peak_python_allocated_bytes": 401669,
+        "median_ms": {
+          "compilation_ms": 1.7170775,
+          "discovery_ms": 3.6214995,
+          "end_to_end_ms": 5.857907
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 6,
+        "level": 6,
+        "max_nodes": 11,
+        "max_peak_python_allocated_bytes": 401613,
+        "median_ms": {
+          "compilation_ms": 1.696546,
+          "discovery_ms": 0.1266665,
+          "end_to_end_ms": 2.2900644999999997
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 12,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 411123,
+        "median_ms": {
+          "compilation_ms": 1.7581579999999999,
+          "discovery_ms": 3.7571405,
+          "end_to_end_ms": 6.0291865
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 12,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 416441,
+        "median_ms": {
+          "compilation_ms": 1.770238,
+          "discovery_ms": 4.523973,
+          "end_to_end_ms": 6.7632695
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 12,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401689,
+        "median_ms": {
+          "compilation_ms": 1.815032,
+          "discovery_ms": 3.7323095,
+          "end_to_end_ms": 6.0628885
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 12,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401607,
+        "median_ms": {
+          "compilation_ms": 1.76006,
+          "discovery_ms": 0.12117,
+          "end_to_end_ms": 2.339996
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 18,
+        "level": 18,
+        "max_nodes": 137,
+        "max_peak_python_allocated_bytes": 411117,
+        "median_ms": {
+          "compilation_ms": 1.8967304999999999,
+          "discovery_ms": 3.3111189999999997,
+          "end_to_end_ms": 6.110457
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 18,
+        "level": 18,
+        "max_nodes": 137,
+        "max_peak_python_allocated_bytes": 412617,
+        "median_ms": {
+          "compilation_ms": 1.886993,
+          "discovery_ms": 4.4958875,
+          "end_to_end_ms": 7.245737
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 18,
+        "level": 18,
+        "max_nodes": 137,
+        "max_peak_python_allocated_bytes": 401657,
+        "median_ms": {
+          "compilation_ms": 1.958096,
+          "discovery_ms": 3.766242,
+          "end_to_end_ms": 6.7079785
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 18,
+        "level": 18,
+        "max_nodes": 137,
+        "max_peak_python_allocated_bytes": 401601,
+        "median_ms": {
+          "compilation_ms": 1.8920065,
+          "discovery_ms": 0.1198655,
+          "end_to_end_ms": 2.487439
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 24,
+        "level": 24,
+        "max_nodes": 254,
+        "max_peak_python_allocated_bytes": 411111,
+        "median_ms": {
+          "compilation_ms": 2.0941850000000004,
+          "discovery_ms": 3.341741,
+          "end_to_end_ms": 5.9223859999999995
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 24,
+        "level": 24,
+        "max_nodes": 254,
+        "max_peak_python_allocated_bytes": 412611,
+        "median_ms": {
+          "compilation_ms": 2.3673640000000002,
+          "discovery_ms": 5.2018065,
+          "end_to_end_ms": 8.208198
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 24,
+        "level": 24,
+        "max_nodes": 254,
+        "max_peak_python_allocated_bytes": 402120,
+        "median_ms": {
+          "compilation_ms": 2.1394175,
+          "discovery_ms": 3.8893755,
+          "end_to_end_ms": 6.802363
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 24,
+        "level": 24,
+        "max_nodes": 254,
+        "max_peak_python_allocated_bytes": 401595,
+        "median_ms": {
+          "compilation_ms": 2.0729230000000003,
+          "discovery_ms": 0.12634299999999998,
+          "end_to_end_ms": 2.6887730000000003
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 25,
+        "level": 25,
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 411110,
+        "median_ms": {
+          "compilation_ms": 1.1877925,
+          "discovery_ms": 3.296334,
+          "end_to_end_ms": 5.077483
+        },
+        "method": "mars",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "catalog_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 25,
+        "level": 25,
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 412610,
+        "median_ms": {
+          "compilation_ms": 1.1945295,
+          "discovery_ms": 4.9112105,
+          "end_to_end_ms": 6.247977499999999
+        },
+        "method": "bm25",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "catalog_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 25,
+        "level": 25,
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 401650,
+        "median_ms": {
+          "compilation_ms": 1.2352875,
+          "discovery_ms": 3.621188,
+          "end_to_end_ms": 5.0295305
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "catalog_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "eligible",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 25,
+        "level": 25,
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 401594,
+        "median_ms": {
+          "compilation_ms": 1.1928575,
+          "discovery_ms": 0.1332415,
+          "end_to_end_ms": 1.468703
+        },
+        "method": "oracle",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "catalog_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 2,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 411123,
+        "median_ms": {
+          "compilation_ms": 1.7493185,
+          "discovery_ms": 3.30438,
+          "end_to_end_ms": 5.9599210000000005
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 2,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 412623,
+        "median_ms": {
+          "compilation_ms": 1.735686,
+          "discovery_ms": 4.4877695,
+          "end_to_end_ms": 7.1926675
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 2,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401663,
+        "median_ms": {
+          "compilation_ms": 1.772435,
+          "discovery_ms": 3.568898,
+          "end_to_end_ms": 5.8092385
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 2,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 401607,
+        "median_ms": {
+          "compilation_ms": 1.7370459999999999,
+          "discovery_ms": 0.123359,
+          "end_to_end_ms": 2.3300255
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 2,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 4,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 420205,
+        "median_ms": {
+          "compilation_ms": 1.7644060000000001,
+          "discovery_ms": 3.239099,
+          "end_to_end_ms": 5.9174945
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 4,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 421705,
+        "median_ms": {
+          "compilation_ms": 1.7699630000000002,
+          "discovery_ms": 4.929377000000001,
+          "end_to_end_ms": 7.160908
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 4,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 410897,
+        "median_ms": {
+          "compilation_ms": 1.7921955,
+          "discovery_ms": 3.5448399999999998,
+          "end_to_end_ms": 5.8127255
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 4,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 410689,
+        "median_ms": {
+          "compilation_ms": 1.733705,
+          "discovery_ms": 0.11601049999999999,
+          "end_to_end_ms": 2.3237575
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 8,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 423393,
+        "median_ms": {
+          "compilation_ms": 1.838281,
+          "discovery_ms": 3.242529,
+          "end_to_end_ms": 6.052401
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 8,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 8,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 424893,
+        "median_ms": {
+          "compilation_ms": 1.8464905,
+          "discovery_ms": 4.8920935,
+          "end_to_end_ms": 7.249383
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 8,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 8,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 413933,
+        "median_ms": {
+          "compilation_ms": 1.9049665,
+          "discovery_ms": 3.450796,
+          "end_to_end_ms": 5.9113895
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 8,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 8,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 413877,
+        "median_ms": {
+          "compilation_ms": 1.8497435000000002,
+          "discovery_ms": 0.1245775,
+          "end_to_end_ms": 2.469195
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 8,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 16,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 9283265,
+        "median_ms": {
+          "compilation_ms": 42.9068985,
+          "discovery_ms": 3.7369725,
+          "end_to_end_ms": 49.525832
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 16,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 16,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 9287753,
+        "median_ms": {
+          "compilation_ms": 44.0448555,
+          "discovery_ms": 4.627111,
+          "end_to_end_ms": 48.76034
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 16,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 16,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 9265968,
+        "median_ms": {
+          "compilation_ms": 44.242487499999996,
+          "discovery_ms": 3.876924,
+          "end_to_end_ms": 49.202995
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 16,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 16,
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 9272945,
+        "median_ms": {
+          "compilation_ms": 46.8329025,
+          "discovery_ms": 0.149169,
+          "end_to_end_ms": 48.0689415
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 16,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 17,
+        "max_nodes": 55,
+        "max_peak_python_allocated_bytes": 430584,
+        "median_ms": {
+          "compilation_ms": 1.457913,
+          "discovery_ms": 3.3511225,
+          "end_to_end_ms": 5.404674
+        },
+        "method": "mars",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 17,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "binding_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 17,
+        "max_nodes": 55,
+        "max_peak_python_allocated_bytes": 432080,
+        "median_ms": {
+          "compilation_ms": 1.4602985,
+          "discovery_ms": 4.9234145,
+          "end_to_end_ms": 6.519112999999999
+        },
+        "method": "bm25",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 17,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "binding_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 17,
+        "max_nodes": 55,
+        "max_peak_python_allocated_bytes": 421120,
+        "median_ms": {
+          "compilation_ms": 1.51154,
+          "discovery_ms": 3.9045795,
+          "end_to_end_ms": 5.575457
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 17,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "binding_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "producers",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 17,
+        "max_nodes": 55,
+        "max_peak_python_allocated_bytes": 421064,
+        "median_ms": {
+          "compilation_ms": 1.4856120000000002,
+          "discovery_ms": 0.13218950000000002,
+          "end_to_end_ms": 1.8102
+        },
+        "method": "oracle",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 17,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "binding_search_bound_exceeded": 4
+        }
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": "alternative_services",
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 420111,
+        "median_ms": {
+          "compilation_ms": 2.040263,
+          "discovery_ms": 3.2943049999999996,
+          "end_to_end_ms": 6.2295739999999995
+        },
+        "method": "mars",
+        "outcomes": {
+          "incorrect_commit": 1,
+          "valid_commit": 3
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "alternative_services",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "alternative_services",
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 421611,
+        "median_ms": {
+          "compilation_ms": 2.0329385,
+          "discovery_ms": 4.941098,
+          "end_to_end_ms": 7.418839
+        },
+        "method": "bm25",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "alternative_services",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "alternative_services",
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 410651,
+        "median_ms": {
+          "compilation_ms": 2.0748175,
+          "discovery_ms": 3.5320445,
+          "end_to_end_ms": 6.0793235
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "alternative_services",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "alternative_services",
+        "max_nodes": 56,
+        "max_peak_python_allocated_bytes": 410595,
+        "median_ms": {
+          "compilation_ms": 2.0352854999999996,
+          "discovery_ms": 0.1208835,
+          "end_to_end_ms": 2.613461
+        },
+        "method": "oracle",
+        "outcomes": {
+          "valid_commit": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "alternative_services",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": "typed_incompatibility",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 420229,
+        "median_ms": {
+          "compilation_ms": 2.0185139999999997,
+          "discovery_ms": 3.3035989999999997,
+          "end_to_end_ms": 5.9605855
+        },
+        "method": "mars",
+        "outcomes": {
+          "justified_infeasible": 3,
+          "unjustified_request_infeasibility": 1
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "typed_incompatibility",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "typed_incompatibility",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 421729,
+        "median_ms": {
+          "compilation_ms": 2.0175885,
+          "discovery_ms": 4.924006,
+          "end_to_end_ms": 7.074591
+        },
+        "method": "bm25",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "typed_incompatibility",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "typed_incompatibility",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 417733,
+        "median_ms": {
+          "compilation_ms": 2.0654825,
+          "discovery_ms": 3.6371640000000003,
+          "end_to_end_ms": 5.8659885
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "typed_incompatibility",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "typed_incompatibility",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 410713,
+        "median_ms": {
+          "compilation_ms": 2.027604,
+          "discovery_ms": 0.133492,
+          "end_to_end_ms": 2.304481
+        },
+        "method": "oracle",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "typed_incompatibility",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": "qos_conflict",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 420205,
+        "median_ms": {
+          "compilation_ms": 1.8444315,
+          "discovery_ms": 3.322043,
+          "end_to_end_ms": 5.705507
+        },
+        "method": "mars",
+        "outcomes": {
+          "justified_infeasible": 3,
+          "unjustified_request_infeasibility": 1
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "qos_conflict",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "qos_conflict",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 421705,
+        "median_ms": {
+          "compilation_ms": 1.964491,
+          "discovery_ms": 4.9374665,
+          "end_to_end_ms": 6.979766
+        },
+        "method": "bm25",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "qos_conflict",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "qos_conflict",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 410745,
+        "median_ms": {
+          "compilation_ms": 1.9517555,
+          "discovery_ms": 3.7599964999999997,
+          "end_to_end_ms": 5.9937784999999995
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "qos_conflict",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "qos_conflict",
+        "max_nodes": 220,
+        "max_peak_python_allocated_bytes": 410689,
+        "median_ms": {
+          "compilation_ms": 1.888572,
+          "discovery_ms": 0.1377995,
+          "end_to_end_ms": 2.2064955
+        },
+        "method": "oracle",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "qos_conflict",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": "missing_capability",
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 420201,
+        "median_ms": {
+          "compilation_ms": 1.2625295,
+          "discovery_ms": 3.3313705000000002,
+          "end_to_end_ms": 5.0827785
+        },
+        "method": "mars",
+        "outcomes": {
+          "justified_infeasible": 3,
+          "unjustified_request_infeasibility": 1
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "missing_capability",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "missing_capability",
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 421701,
+        "median_ms": {
+          "compilation_ms": 1.1976615000000002,
+          "discovery_ms": 4.912018,
+          "end_to_end_ms": 6.2754525
+        },
+        "method": "bm25",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "missing_capability",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "missing_capability",
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 410741,
+        "median_ms": {
+          "compilation_ms": 1.2499764999999998,
+          "discovery_ms": 3.6659865,
+          "end_to_end_ms": 5.1210445
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "missing_capability",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "missing_capability",
+        "max_nodes": 0,
+        "max_peak_python_allocated_bytes": 410685,
+        "median_ms": {
+          "compilation_ms": 1.1909195000000001,
+          "discovery_ms": 0.135119,
+          "end_to_end_ms": 1.470029
+        },
+        "method": "oracle",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "missing_capability",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": "dependency_cycle",
+        "max_nodes": 325,
+        "max_peak_python_allocated_bytes": 420290,
+        "median_ms": {
+          "compilation_ms": 2.357201,
+          "discovery_ms": 3.3158874999999997,
+          "end_to_end_ms": 6.290005
+        },
+        "method": "mars",
+        "outcomes": {
+          "justified_infeasible": 3,
+          "unjustified_request_infeasibility": 1
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "dependency_cycle",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "dependency_cycle",
+        "max_nodes": 325,
+        "max_peak_python_allocated_bytes": 421790,
+        "median_ms": {
+          "compilation_ms": 2.3655359999999996,
+          "discovery_ms": 4.956227,
+          "end_to_end_ms": 7.4550975
+        },
+        "method": "bm25",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "dependency_cycle",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "dependency_cycle",
+        "max_nodes": 325,
+        "max_peak_python_allocated_bytes": 410830,
+        "median_ms": {
+          "compilation_ms": 2.401974,
+          "discovery_ms": 3.797747,
+          "end_to_end_ms": 6.4160145
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "dependency_cycle",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "structure",
+        "budget": 200000,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": "dependency_cycle",
+        "max_nodes": 325,
+        "max_peak_python_allocated_bytes": 410774,
+        "median_ms": {
+          "compilation_ms": 2.3577835,
+          "discovery_ms": 0.13366,
+          "end_to_end_ms": 2.635577
+        },
+        "method": "oracle",
+        "outcomes": {
+          "justified_infeasible": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "dependency_cycle",
+        "unknown_by_reason": {}
+      },
+      {
+        "axis": "budget",
+        "budget": 1,
+        "correct_semantic_selections": 3,
+        "eligible": 12,
+        "level": 1,
+        "max_nodes": 2,
+        "max_peak_python_allocated_bytes": 420195,
+        "median_ms": {
+          "compilation_ms": 1.1955175,
+          "discovery_ms": 3.6862205,
+          "end_to_end_ms": 5.0641815
+        },
+        "method": "mars",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "compiler_search_limit": 4
+        }
+      },
+      {
+        "axis": "budget",
+        "budget": 1,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 1,
+        "max_nodes": 2,
+        "max_peak_python_allocated_bytes": 421695,
+        "median_ms": {
+          "compilation_ms": 1.1953785,
+          "discovery_ms": 4.4887615,
+          "end_to_end_ms": 6.271255
+        },
+        "method": "bm25",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "compiler_search_limit": 4
+        }
+      },
+      {
+        "axis": "budget",
+        "budget": 1,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 1,
+        "max_nodes": 2,
+        "max_peak_python_allocated_bytes": 410735,
+        "median_ms": {
+          "compilation_ms": 1.234296,
+          "discovery_ms": 3.5155005,
+          "end_to_end_ms": 5.0359774999999996
+        },
+        "method": "embedding_lsa",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "compiler_search_limit": 4
+        }
+      },
+      {
+        "axis": "budget",
+        "budget": 1,
+        "correct_semantic_selections": 4,
+        "eligible": 12,
+        "level": 1,
+        "max_nodes": 2,
+        "max_peak_python_allocated_bytes": 410679,
+        "median_ms": {
+          "compilation_ms": 1.198013,
+          "discovery_ms": 0.13345,
+          "end_to_end_ms": 1.467276
+        },
+        "method": "oracle",
+        "outcomes": {
+          "unknown": 4
+        },
+        "ports": 4,
+        "raw": 50,
+        "requests": 4,
+        "scenario": "feasible",
+        "unknown_by_reason": {
+          "compiler_search_limit": 4
+        }
+      }
+    ],
+    "conditions": {
+      "bm25": {
+        "justified_infeasible": 16,
+        "unknown": 12,
+        "valid_commit": 52
+      },
+      "embedding_lsa": {
+        "justified_infeasible": 16,
+        "unknown": 12,
+        "valid_commit": 52
+      },
+      "mars": {
+        "incorrect_commit": 13,
+        "justified_infeasible": 12,
+        "unjustified_request_infeasibility": 4,
+        "unknown": 12,
+        "valid_commit": 39
+      },
+      "oracle": {
+        "justified_infeasible": 16,
+        "unknown": 12,
+        "valid_commit": 52
+      }
+    },
+    "fixtures": 80,
+    "observations": 320,
+    "scope": "synthetic operating envelope, matched compiler only"
+  },
+  "discretionary": {
+    "cohorts": {
+      "always_abstain": {
+        "all": {
+          "answer_coverage": 0.0,
+          "cases": 60,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 60
+          }
+        },
+        "asset_identity": {
+          "answer_coverage": 0.0,
+          "cases": 20,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 20
+          }
+        },
+        "controlled": {
+          "answer_coverage": 0.0,
+          "cases": 40,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 40
+          }
+        },
+        "episode_identity": {
+          "answer_coverage": 0.0,
+          "cases": 20,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 20
+          }
+        },
+        "observed": {
+          "answer_coverage": 0.0,
+          "cases": 20,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 20
+          }
+        },
+        "partial_record": {
+          "answer_coverage": 0.0,
+          "cases": 20,
+          "correct_supported_among_released": null,
+          "outcomes": {
+            "unnecessary_abstention": 20
+          }
+        }
+      },
+      "direct": {
+        "all": {
+          "answer_coverage": 0.8666666666666667,
+          "cases": 60,
+          "correct_supported_among_released": 0.6923076923076923,
+          "outcomes": {
+            "correct_supported_answer": 36,
+            "unnecessary_abstention": 8,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "asset_identity": {
+          "answer_coverage": 1.0,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 20
+          }
+        },
+        "controlled": {
+          "answer_coverage": 1.0,
+          "cases": 40,
+          "correct_supported_among_released": 0.6,
+          "outcomes": {
+            "correct_supported_answer": 24,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "episode_identity": {
+          "answer_coverage": 1.0,
+          "cases": 20,
+          "correct_supported_among_released": 0.2,
+          "outcomes": {
+            "correct_supported_answer": 4,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "observed": {
+          "answer_coverage": 0.6,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 12,
+            "unnecessary_abstention": 8
+          }
+        },
+        "partial_record": {
+          "answer_coverage": 0.6,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 12,
+            "unnecessary_abstention": 8
+          }
+        }
+      },
+      "mars": {
+        "all": {
+          "answer_coverage": 0.8666666666666667,
+          "cases": 60,
+          "correct_supported_among_released": 0.6923076923076923,
+          "outcomes": {
+            "correct_supported_answer": 36,
+            "unnecessary_abstention": 8,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "asset_identity": {
+          "answer_coverage": 1.0,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 20
+          }
+        },
+        "controlled": {
+          "answer_coverage": 1.0,
+          "cases": 40,
+          "correct_supported_among_released": 0.6,
+          "outcomes": {
+            "correct_supported_answer": 24,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "episode_identity": {
+          "answer_coverage": 1.0,
+          "cases": 20,
+          "correct_supported_among_released": 0.2,
+          "outcomes": {
+            "correct_supported_answer": 4,
+            "wrong_or_unsupported_answer": 16
+          }
+        },
+        "observed": {
+          "answer_coverage": 0.6,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 12,
+            "unnecessary_abstention": 8
+          }
+        },
+        "partial_record": {
+          "answer_coverage": 0.6,
+          "cases": 20,
+          "correct_supported_among_released": 1.0,
+          "outcomes": {
+            "correct_supported_answer": 12,
+            "unnecessary_abstention": 8
+          }
+        }
+      }
+    },
+    "counts_by_packet_judgment": {
+      "distinct": 36,
+      "same": 24
+    },
+    "mars_paired_supported_dispositions": {
+      "always_abstain": {
+        "ci_95": [
+          0.5,
+          0.7142857142857143
+        ],
+        "estimate": 0.6,
+        "groups": 34
+      },
+      "direct": {
+        "ci_95": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "groups": 34
+      }
+    },
+    "pre_adjudication_agreement": {
+      "packet_judgment": {
+        "a_by_b": {
+          "distinct": {
+            "distinct": 36,
+            "insufficient": 0,
+            "same": 0
+          },
+          "insufficient": {
+            "distinct": 0,
+            "insufficient": 0,
+            "same": 0
+          },
+          "same": {
+            "distinct": 0,
+            "insufficient": 0,
+            "same": 24
+          }
+        },
+        "case_count": 60,
+        "cohen_kappa": 1.0,
+        "disagreements": 0,
+        "raw_agreement": 1.0
+      },
+      "underlying_judgment": {
+        "a_by_b": {
+          "distinct": {
+            "distinct": 0,
+            "insufficient": 0,
+            "same": 0
+          },
+          "insufficient": {
+            "distinct": 0,
+            "insufficient": 60,
+            "same": 0
+          },
+          "same": {
+            "distinct": 0,
+            "insufficient": 0,
+            "same": 0
+          }
+        },
+        "case_count": 60,
+        "cohen_kappa": null,
+        "disagreements": 0,
+        "raw_agreement": 1.0
+      }
+    },
+    "scope": "agreement with packet-level analyst judgments; separate observed and controlled evidence"
+  },
+  "explanation_rerating": {
+    "mean_scores_1_to_5": {
+      "analytical_usefulness": 4.375,
+      "citation_relevance": 4.958333333333333,
+      "clarity": 4.533333333333333,
+      "correctness": 4.916666666666667,
+      "coverage": 4.125,
+      "qualification": 4.725
+    },
+    "normalized_interrater_mae": 0.09861111111111111,
+    "normalized_mean_quality": 0.9013888888888888,
+    "quality_thresholds_passed": false,
+    "sample_composition": {
+      "account_profile_similarity": {
+        "insufficient": 6,
+        "negative": 3,
+        "positive": 3
+      },
+      "bridge_completion_verification": {
+        "insufficient": 6,
+        "negative": 3,
+        "positive": 3
+      },
+      "bridge_transaction_association": {
+        "insufficient": 6,
+        "negative": 2,
+        "positive": 4
+      },
+      "directional_bridge_flow_shift": {
+        "insufficient": 6,
+        "negative": 3,
+        "positive": 3
+      },
+      "large_transfer_qualification": {
+        "insufficient": 6,
+        "negative": 3,
+        "positive": 3
+      }
+    },
+    "sample_count": 60,
+    "scope": "whole-source-group bootstrap conditional on two fixed non-author raters, scored separately from coauthors",
+    "source_group_bootstrap": {
+      "ci_95": [
+        0.8781094527363185,
+        0.9252049180327869
+      ],
+      "estimate": 0.9013888888888889,
+      "groups": 20
+    },
+    "unsupported_count": 2
+  },
+  "handoff": {
+    "cohort": {
+      "fixtures_by_variant": {
+        "authorized_retry": 70,
+        "candidate_operand": 70,
+        "clean": 70,
+        "compound": 30,
+        "equivalent_order": 30,
+        "stale_admission_version": 70,
+        "stale_publication_binding": 70,
+        "stale_reader": 30,
+        "wrong_reader_binding": 30
+      },
+      "groups": 15,
+      "parents": 70,
+      "source_split_parents": {
+        "test": 20,
+        "validation": 50
+      }
+    },
+    "fault_results": {
+      "all_faults": {
+        "direct": {
+          "diagnosis_timing_denominator": 0,
+          "exact_before_replay": 0,
+          "false_localization": 0,
+          "faulted_release_accepted": 0,
+          "matched_clean_release": 177,
+          "median_decided_diagnosis_ms": null,
+          "median_recovery_ms": 1.8663835,
+          "recovery_equivalent": 300,
+          "recovery_reads": 306,
+          "recovery_stages": 1506,
+          "trials": 300,
+          "unresolved": 300,
+          "verification_reader_inventory_exact": 0
+        },
+        "direct_linked": {
+          "diagnosis_timing_denominator": 300,
+          "exact_before_replay": 300,
+          "false_localization": 0,
+          "faulted_release_accepted": 0,
+          "matched_clean_release": 177,
+          "median_decided_diagnosis_ms": 0.781402,
+          "median_recovery_ms": 4.389193,
+          "recovery_equivalent": 300,
+          "recovery_reads": 111,
+          "recovery_stages": 801,
+          "trials": 300,
+          "unresolved": 0,
+          "verification_reader_inventory_exact": 180
+        },
+        "direct_reader_log": {
+          "diagnosis_timing_denominator": 0,
+          "exact_before_replay": 0,
+          "false_localization": 0,
+          "faulted_release_accepted": 0,
+          "matched_clean_release": 177,
+          "median_decided_diagnosis_ms": null,
+          "median_recovery_ms": 1.870587,
+          "recovery_equivalent": 300,
+          "recovery_reads": 306,
+          "recovery_stages": 1506,
+          "trials": 300,
+          "unresolved": 300,
+          "verification_reader_inventory_exact": 180
+        },
+        "mars": {
+          "diagnosis_timing_denominator": 300,
+          "exact_before_replay": 300,
+          "false_localization": 0,
+          "faulted_release_accepted": 0,
+          "matched_clean_release": 177,
+          "median_decided_diagnosis_ms": 0.93084,
+          "median_recovery_ms": 4.949686,
+          "recovery_equivalent": 300,
+          "recovery_reads": 111,
+          "recovery_stages": 801,
+          "trials": 300,
+          "unresolved": 0,
+          "verification_reader_inventory_exact": 180
+        }
+      },
+      "by_variant": {
+        "authorized_retry": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.724248,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.769907,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "candidate_operand": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.0951655,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": 0.563114,
+            "median_recovery_ms": 2.924182,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 140,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.0496675,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": 0.6162705,
+            "median_recovery_ms": 3.1989135,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 140,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "clean": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.76916,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.809227,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "compound": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.422289,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": 0.9417915,
+            "median_recovery_ms": 6.2691375,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 141,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.551559,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 0,
+            "median_decided_diagnosis_ms": 1.0315495,
+            "median_recovery_ms": 7.186026,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 141,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "equivalent_order": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 30,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": 1.394719,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 30,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 30,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": 1.544404,
+            "median_recovery_ms": null,
+            "recovery_equivalent": 30,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "stale_admission_version": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.38696,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.4985645,
+            "median_recovery_ms": 3.247283,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 280,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.163234,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.5793145,
+            "median_recovery_ms": 3.5908555,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 280,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "stale_publication_binding": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.568186,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.729514,
+            "median_recovery_ms": 1.859797,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 1.1298955,
+            "recovery_equivalent": 70,
+            "recovery_reads": 51,
+            "recovery_stages": 331,
+            "trials": 70,
+            "unresolved": 70,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 70,
+            "exact_before_replay": 70,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 70,
+            "median_decided_diagnosis_ms": 0.820522,
+            "median_recovery_ms": 2.6274905,
+            "recovery_equivalent": 70,
+            "recovery_reads": 0,
+            "recovery_stages": 0,
+            "trials": 70,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "stale_reader": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 7,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.4058075,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 7,
+            "median_decided_diagnosis_ms": 0.948851,
+            "median_recovery_ms": 6.209881,
+            "recovery_equivalent": 30,
+            "recovery_reads": 30,
+            "recovery_stages": 120,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 7,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.726778,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 7,
+            "median_decided_diagnosis_ms": 1.091786,
+            "median_recovery_ms": 6.620416,
+            "recovery_equivalent": 30,
+            "recovery_reads": 30,
+            "recovery_stages": 120,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        },
+        "wrong_reader_binding": {
+          "direct": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.703335,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 0
+          },
+          "direct_linked": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": 0.988773,
+            "median_recovery_ms": 5.95364,
+            "recovery_equivalent": 30,
+            "recovery_reads": 30,
+            "recovery_stages": 120,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          },
+          "direct_reader_log": {
+            "diagnosis_timing_denominator": 0,
+            "exact_before_replay": 0,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": null,
+            "median_recovery_ms": 2.7234915,
+            "recovery_equivalent": 30,
+            "recovery_reads": 51,
+            "recovery_stages": 171,
+            "trials": 30,
+            "unresolved": 30,
+            "verification_reader_inventory_exact": 30
+          },
+          "mars": {
+            "diagnosis_timing_denominator": 30,
+            "exact_before_replay": 30,
+            "false_localization": 0,
+            "faulted_release_accepted": 0,
+            "matched_clean_release": 30,
+            "median_decided_diagnosis_ms": 1.0617875,
+            "median_recovery_ms": 6.639802,
+            "recovery_equivalent": 30,
+            "recovery_reads": 30,
+            "recovery_stages": 120,
+            "trials": 30,
+            "unresolved": 0,
+            "verification_reader_inventory_exact": 30
+          }
+        }
+      }
+    },
+    "matched_comparison": {
+      "bootstrap_unit": "whole_source_group_stratified_by_family_membership_signature",
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "control": "direct_linked",
+      "effect": 0.0,
+      "eligible_for_planned_stronger_claim": false,
+      "meets_planned_minimum_groups": false,
+      "meets_predeclared_practical_gain_with_positive_interval": false,
+      "metric": "exact_before_replay",
+      "n": 70,
+      "p_value": 1.0,
+      "p_value_method": "exact_source_group_sign_flip",
+      "source_groups": 15,
+      "treatment": "mars"
+    },
+    "receipt_checks": {
+      "original_accepted": true,
+      "rejected_against_retained_commitment": {
+        "deleted": true,
+        "inserted": true,
+        "modified": true,
+        "reordered": true,
+        "rewritten_with_fresh_chain": true,
+        "truncated": true
+      },
+      "rewritten_matches_its_own_head": true,
+      "scope": "commitment already retained at verification time; omissions before capture and source truth out of scope"
+    },
+    "timing": [
+      {
+        "median_audit_bytes": 34879.0,
+        "median_batch_requests_per_second": 180.21447891524065,
+        "median_ms": 3.8773065,
+        "mode": "mars",
+        "p95_ms": 12.637189549999999,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 0.0,
+        "median_batch_requests_per_second": 321.23335546003983,
+        "median_ms": 2.010897,
+        "mode": "direct",
+        "p95_ms": 7.554353750000001,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 69.0,
+        "median_batch_requests_per_second": 357.88176247115433,
+        "median_ms": 1.5990389999999999,
+        "mode": "direct_reader_log",
+        "p95_ms": 7.4975093500000005,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 31635.0,
+        "median_batch_requests_per_second": 187.51116595509126,
+        "median_ms": 3.6755125,
+        "mode": "direct_linked",
+        "p95_ms": 13.71142555,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 34879.0,
+        "median_batch_requests_per_second": 70.78029213283443,
+        "median_ms": 22.643763999999997,
+        "mode": "mars",
+        "p95_ms": 244.08846925,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 0.0,
+        "median_batch_requests_per_second": 146.74345273583944,
+        "median_ms": 8.5600305,
+        "mode": "direct",
+        "p95_ms": 133.23232585000002,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 69.0,
+        "median_batch_requests_per_second": 172.89697627394074,
+        "median_ms": 4.2696375,
+        "mode": "direct_reader_log",
+        "p95_ms": 133.10491385,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 31635.0,
+        "median_batch_requests_per_second": 79.82562662047803,
+        "median_ms": 18.17615,
+        "mode": "direct_linked",
+        "p95_ms": 263.22151185,
+        "policy": "memory",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 34879.0,
+        "median_batch_requests_per_second": 140.904719331024,
+        "median_ms": 5.1125935,
+        "mode": "mars",
+        "p95_ms": 16.390401400000002,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 0.0,
+        "median_batch_requests_per_second": 333.97793619612986,
+        "median_ms": 1.9361774999999999,
+        "mode": "direct",
+        "p95_ms": 7.2733680000000005,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 69.0,
+        "median_batch_requests_per_second": 280.85759642381936,
+        "median_ms": 2.6049670000000003,
+        "mode": "direct_reader_log",
+        "p95_ms": 8.313385049999999,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 31635.0,
+        "median_batch_requests_per_second": 166.4371648749048,
+        "median_ms": 4.297084,
+        "mode": "direct_linked",
+        "p95_ms": 14.60052635,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 1
+      },
+      {
+        "median_audit_bytes": 34879.0,
+        "median_batch_requests_per_second": 64.13092565206601,
+        "median_ms": 32.5466495,
+        "mode": "mars",
+        "p95_ms": 248.21114300000002,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 0.0,
+        "median_batch_requests_per_second": 145.50250186979028,
+        "median_ms": 9.2095815,
+        "mode": "direct",
+        "p95_ms": 149.29596135,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 69.0,
+        "median_batch_requests_per_second": 164.98046496953526,
+        "median_ms": 10.621744,
+        "mode": "direct_reader_log",
+        "p95_ms": 116.8789245,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 4
+      },
+      {
+        "median_audit_bytes": 31635.0,
+        "median_batch_requests_per_second": 87.04911453056226,
+        "median_ms": 24.780682499999998,
+        "mode": "direct_linked",
+        "p95_ms": 183.77772985,
+        "policy": "fsync",
+        "requests": 210,
+        "workers": 4
+      }
+    ]
+  },
+  "handoff_checkpoint_sha256": "e91fb2129f65b9a83cfd912904015eeea4fed10dbb3a38790df7485e4351ba71"
+}

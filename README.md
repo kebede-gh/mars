@@ -1,6 +1,6 @@
 # MARS
 
-**Contract-governed, auditable execution for verified cross-chain analytics.**
+**Auditable service orchestration for verified cross-chain analytics.**
 
 MARS uses six deterministic roles to analyze frozen Ethereum and Solana evidence. The Supervisor admits a typed service plan, the chain analysts validate the delivered observations, the Resolver applies the public task predicate, the Verifier checks the candidate and its citations, and the Composer renders the verified outcome. Structured receipts record what each role received and produced.
 
@@ -33,6 +33,8 @@ The last two commands verify the release, recalculate headline statistics from t
 | `docs/` | Setup, replay, evaluation protocols, and evidence provenance |
 
 On the 150 analytical test cases, MARS and verified direct execution each achieve **130/150 strict successes**. MARS avoids **205 of 900 role executions** relative to the eager workflow. The paired verification diagnostic measures a **0.29 ms median clean-request overhead** and finds **zero unsupported claim releases with full verification versus 40 with schema-only checking**.
+
+Across 300 injected handoff faults, MARS and linked direct execution each identify the first affected handoff and its consumed evidence before replay in all 300 trials. Plain verified direct execution and compact reader logging each identify zero under this endpoint. See the [audit and trust scope](docs/audit.md).
 
 See the [execution guide](docs/reproduction.md), [evaluation protocols](docs/evaluation.md), and [data and provenance notes](docs/data.md). Cite the project using [CITATION.cff](CITATION.cff).
 
