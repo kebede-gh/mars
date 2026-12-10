@@ -16,7 +16,7 @@
       "caption": "MARS service orchestration, from scoped evidence to verified release and linked execution records.",
       "panels": 1,
       "path": "mars_architecture.pdf",
-      "sha256": "bae6eed07d43a663b783aa97b823a285c93946c7e6bc3340f163b0f814b74d3e"
+      "sha256": "b0218f3db69866845f8e9c6d546f87e730d2e4c0da964ba3e6312fbe6078a65f"
     },
     {
       "caption": "Matched role comparisons. (a) Roles saved or percentage-point gains. (b) Pairs favoring the full system. (c) Analyst Utility loss across 54 settings. Daggers mark output-dependence checks.",
