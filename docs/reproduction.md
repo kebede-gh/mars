@@ -42,6 +42,6 @@ The example is a synthetic event-rate comparison. It exercises the same packet-s
 
 ## Inspect the recorded measurements
 
-The results script calculates strict-success counts, citation F1, required support, role executions avoided, clean verification overhead, and delivery-fault audit counts. The companion JSON summaries include source-group intervals, verification variants, recovery comparisons, and human-review ratings aggregated over the sample.
+The results script calculates strict-success counts, citation F1, required support, role executions avoided, clean verification overhead, and delivery-fault audit counts. It also reports the recorded localization counts and recovery reads for the separate 300-fault handoff audit. The companion JSON summaries include source-group intervals, verification variants, recovery comparisons, and human-review ratings aggregated over the sample.
 
 The repository includes the research execution, profiling, and diagnostic implementations. Archive-bound coordinator commands use source and artifact checksums from the controlled collection. The public commands above replay the scored benchmark and recalculate recorded outcomes using the packaged inputs.

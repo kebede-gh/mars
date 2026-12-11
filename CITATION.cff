@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or the benchmark, please cite MARS."
 type: software
-title: "MARS: Contract-Governed Auditable Execution for Verified Cross-Chain Analytics"
+title: "MARS: Auditable Service Orchestration for Verified Cross-Chain Analytics"
 repository-code: "https://github.com/kebede-gh/mars"
 license: MIT
 authors:

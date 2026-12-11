@@ -14,6 +14,8 @@ The auditor recomputes packet digests and the committed plan fingerprint, checks
 
 ## Recorded audit comparisons
 
-[The aggregate results](../results/audit_comparisons.json) include the matched handoff comparison and timings, packet-level discretionary decisions, membership confirmation, the bounded composition grid, and the non-author explanation rerating. The 300 injected handoff faults span 70 parents in 15 source groups. MARS matches the strongest direct control with linked records. Plain direct and reader-only logging lack the links required by the reconstruction endpoint. Timing panels use the workload and policy indicated in each caption.
+[The aggregate results](../results/audit_comparisons.json) include the matched handoff comparison and timings, packet-level discretionary decisions, membership confirmation, the bounded composition grid, and the non-author explanation rerating. The 300 injected handoff faults span 70 requests in 15 source groups. MARS and linked direct execution each identify the first affected handoff and the evidence it consumed before replay in all 300 fault trials. Each correctly recognizes all 170 clean or equivalent controls and makes 111 recovery reads on the fault trials. Plain direct and direct execution with compact reader logs localize zero faults on the same endpoint.
+
+All four audit configurations share the analytical checks. MARS validates service types and bindings before it commits a typed plan. Linked direct execution records inputs and outputs at each handoff and uses the fixed direct route without typed-plan validation. Timing panels use the workload and policy indicated in each caption.
 
 The public [replay guide](reproduction.md) covers the fixed analytical and composition schedules. The audit JSON records aggregate outcomes; reviewers can recompute the values plotted in the paper from the [figure data](../figures/plotted_values.json).

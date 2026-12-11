@@ -31,6 +31,8 @@ The separate cost trial compares full verification against schema-only checking 
 
 Recovery compares whole-request retry against reuse of validated reader responses. The delivery audit compares native receipts, verified direct execution, and verified direct execution with compact reader logging. Its 40 targeted delivery-fault trials cover stale, extra-scope, partial, and report-binding faults. The joint endpoint requires identifying the affected reader and the records delivered to the Verifier. Replay counts are reported separately from initial audit success.
 
+The separate handoff audit compares MARS with three direct configurations that retain the released answer, compact reader logs, or linked inputs and outputs. It tests 300 injected faults and 170 clean or equivalent controls across 70 requests in 15 source groups. A fault is localized only when the first affected handoff and its consumed evidence are identified before replay. The [audit results](audit.md) distinguish this endpoint from plan validation and recovery work.
+
 ## Human explanation ratings
 
 Two coauthor raters independently scored each of 60 fixed, blinded explanations on six criteria. The case-level mean is normalized by `(score - 1) / 4`. The reported agreement metric is normalized mean absolute error. The interval resamples connected source groups conditional on these two raters. The [rating guide](explanation_review.md) specifies the judgments and rating scale. The release contains aggregate review results.

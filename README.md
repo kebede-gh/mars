@@ -34,7 +34,7 @@ The last two commands verify the release, recalculate headline statistics from t
 
 On the 150 analytical test cases, MARS and verified direct execution each achieve **130/150 strict successes**. MARS avoids **205 of 900 role executions** relative to the eager workflow. The paired verification diagnostic measures a **0.29 ms median clean-request overhead** and finds **zero unsupported claim releases with full verification versus 40 with schema-only checking**.
 
-Across 300 injected handoff faults, MARS and linked direct execution each identify the first affected handoff and its consumed evidence before replay in all 300 trials. Plain verified direct execution and compact reader logging each identify zero under this endpoint. See the [audit and trust scope](docs/audit.md).
+MARS and linked direct execution each localize all 300 injected handoff faults before replay. Plain verified direct execution and direct execution with compact reader logs each localize zero on the same endpoint. MARS also validates service types and bindings before execution. See the [audit and trust scope](docs/audit.md).
 
 See the [execution guide](docs/reproduction.md), [evaluation protocols](docs/evaluation.md), and [data and provenance notes](docs/data.md). Cite the project using [CITATION.cff](CITATION.cff).
 

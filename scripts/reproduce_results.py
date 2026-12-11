@@ -62,6 +62,8 @@ def report(results: Path):
     reader = json.loads((results / "reader_audit_measurements.json").read_text(encoding="utf-8"))
     delivery = [row for row in reader["trials"] if row["variant"] in {
         "stale_response", "extra_scope", "partial_response", "report_binding"}]
+    handoff = json.loads((results / "audit_comparisons.json").read_text(encoding="utf-8"))["handoff"]
+    handoff_faults = handoff["fault_results"]["all_faults"]
     return {"scheduled_quality_observations": len(rows), "primary_test": summary,
             "analytical_mars_roles_per_request": dict(sorted(work.items())),
             "analytical_role_executions_avoided_vs_eager": sum((6 - roles) * count for roles, count in work.items()),
@@ -70,7 +72,14 @@ def report(results: Path):
                 "trials": len(delivery),
                 "initial_joint_correct": sum(row["results"][mode]["initial_joint_correct"] for row in delivery),
                 "replays": sum(row["results"][mode]["replays"] for row in delivery),
-            } for mode in ("mars", "direct", "direct_logged")}}
+            } for mode in ("mars", "direct", "direct_logged")},
+            "handoff_fault_audit": {
+                "source_requests": handoff["cohort"]["parents"],
+                "source_groups": handoff["cohort"]["groups"],
+                "conditions": {mode: {key: row[key] for key in (
+                    "trials", "exact_before_replay", "recovery_reads")}
+                    for mode, row in handoff_faults.items()},
+            }}
 
 
 def main():
